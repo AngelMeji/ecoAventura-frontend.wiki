@@ -28,7 +28,7 @@
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Visualización de sitios ecoturísticos          | Como usuario, quiero poder ver un listado de los sitios ecoturísticos disponibles en Risaralda con sus fotos y descripciones para elegir los que más me interesan.|
 | *Criterios de aceptación*          | - Cada sitio en el listado debe incluir un nombre, una imagen representativa y una breve descripción.<br>- La página del sitio debe incluir al menos 3 imágenes del lugar.<br>- Las imágenes deben cargarse correctamente sin afectar el rendimiento del sitio.<br>- El usuario puede marcar sitios como favoritos. |
-| *Prototipo de la información detallada* | [![listado-lugares.png](https://i.postimg.cc/MGx5jyp6/listado-lugares.png)](https://postimg.cc/3kSms0GV)                                                                 |
+| *Prototipo de la información detallada* |                                                               |
 
 #### Criterios INVEST
 | Criterio      | Revisión                                                                                 |
@@ -47,7 +47,7 @@
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Filtro por categoría         | Como usuario, quiero poder filtrar los sitios ecoturísticos por categorías (ríos, montañas, senderismo, reservas naturales) para encontrar más rápido lo que busco.|
 | *Criterios de aceptación*          | - Al aplicar un filtro, el listado solo muestra los sitios que pertenecen a la(s) categoría(s) seleccionada(s).<br>- En dispositivos móviles, los filtros deben ser accesibles y funcionales sin afectar la experiencia de navegación.<br>- El usuario puede seleccionar múltiples categorías simultáneamente para una búsqueda más específica.<br>- Si el usuario aplica un filtro y luego revisa un sitio en detalle, al regresar al listado los filtros deben seguir activos. |
-| *Prototipo de la información detallada* | [![busqueda.png](https://i.postimg.cc/mDSggW6Z/busqueda.png)](https://postimg.cc/wy7pwZpn)                                                                |
+| *Prototipo de la información detallada* |                                                               |
 
 #### Criterios INVEST
 | Criterio      | Revisión                                                                                 |
@@ -166,7 +166,7 @@
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Guardar sitios favoritos             | Como turista registrado, quiero guardar mis sitios ecoturísticos favoritos para acceder fácilmente.   |
 | *Criterios de aceptación*          | - El usuario puede marcar sitios como favoritos.<br>- La lista de favoritos aparece en el perfil.<br>- Se puede eliminar un favorito.<br>- Funciona solo para usuarios registrados. |
-| *Prototipo de la información detallada* | ![Favoritos](https://github.com/user-attachments/assets/f417f0ab-bdd1-45d9-90e4-e88230e49e43)|                                              
+| *Prototipo de la información detallada* | |                                              
 
 
 | Criterio      | Revisión                                                                                 |
@@ -186,7 +186,7 @@
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Registro de operadores turísticos    | Como operador turístico, quiero registrarme para promocionar mis sitios ecoturísticos.               |
 | *Criterios de aceptación*          | - Formulario con datos de empresa y contacto.<br>- Validación de correo único.<br>- Confirmación por email.<br>- Panel de gestión accesible tras registro. |
-| *Prototipo de la información detallada* | ![registroSocio](https://github.com/user-attachments/assets/52f00127-1ea2-424d-a9fe-1b0f99a7dc9a)|
+| *Prototipo de la información detallada* | |
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
@@ -205,7 +205,7 @@
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Publicación de eventos ecoturísticos | Como operador, quiero publicar eventos y actividades especiales para atraer más visitantes.            |
 | *Criterios de aceptación*          | - Crear evento con título, fecha, descripción e imagen.<br>- Eventos visibles en sección dedicada.<br>- El operador puede editar y eliminar eventos.<br>- Compatible web y móvil. |
-| *Prototipo de la información detallada* |![info_socios](https://github.com/user-attachments/assets/a8a3d052-26f3-401c-903e-542c729b8cbf)![info_socios2](https://github.com/user-attachments/assets/15f8e57a-4600-4cab-9a5a-3e24180943e3)|
+| *Prototipo de la información detallada* ||
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
