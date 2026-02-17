@@ -41,7 +41,8 @@ Funcionalidades desde la perspectiva del usuario:
 ---
 
 ##  Inicio e Introducción
-Visión general del alcance del sistema, público objetivo y estado actual del proyecto.
+
+Descripción general del proyecto
 
 ##  Instalación y Configuración
 Guía para configurar el entorno de desarrollo:
