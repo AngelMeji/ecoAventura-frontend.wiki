@@ -1,6 +1,6 @@
 Historias de Arquitectura - EcoAventura
 
-Este documento registra las decisiones técnicas y la evolución de la arquitectura del proyecto **EcoAventura**, garantizando un sistema escalable, mantenible y robusto.
+Este espacio registra las decisiones técnicas y la evolución de la arquitectura del proyecto **EcoAventura**, garantizando un sistema escalable, mantenible y robusto.
 
 ---
 
