@@ -5,6 +5,8 @@ La API utiliza el formato **JSON** para el intercambio de datos y sigue buenas p
 
 ## URL base de la API
 
+http://localhost:8000/api
+
 
 
 
