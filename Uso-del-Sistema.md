@@ -1,49 +1,53 @@
-# Casos de uso principales
+#  Casos de Uso y Flujo del Sistema - EcoAventura
 
-A continuación, se describen los casos de uso principales del sistema **EcoAventura**, enfocados en los usuarios finales y administradores de la plataforma.
-
-## Usuario
-- Registrarse en la plataforma
-- Iniciar sesión
-- Visualizar rutas ecoturísticas
-- Consultar información de municipios
-- Ver mapa interactivo con puntos de interés
-- Enviar comentarios o sugerencias
-
-## Administrador
-- Iniciar sesión como administrador
-- Gestionar rutas ecoturísticas (crear, editar, eliminar)
-- Gestionar información de municipios
-- Administrar usuarios
-- Moderar comentarios
+Este documento detalla los casos de uso principales para los distintos roles de usuario y describe el flujo de funcionamiento técnico de la plataforma **EcoAventura**.
 
 ---
 
-# Flujo del sistema
+##  Casos de Uso Principales
 
-El flujo general del sistema se describe de la siguiente manera:
+###  Usuario (Visitante / Autenticado)
+- **Registrarse en la plataforma:** Crear una cuenta para acceder a funciones personalizadas.
+- **Iniciar sesión:** Acceder al perfil personal y gestionar datos.
+- **Visualizar destinos ecoturísticos:** Explorar la lista de lugares disponibles con fotos y descripciones.
+- **Consultar información de municipios:** Ver datos específicos de los 14 municipios de Risaralda.
+- **Mapa Interactivo:** Visualizar geográficamente los puntos de interés y rutas.
+- **Interacción Social:** Enviar comentarios, calificar lugares y gestionar favoritos.
 
-1. El usuario accede a la aplicación web desde el navegador.
-2. El frontend en **React** carga la interfaz de usuario.
-3. El usuario puede navegar libremente por las rutas ecoturísticas y la información turística.
-4. Para funcionalidades avanzadas, el usuario se registra o inicia sesión.
-5. El frontend envía solicitudes HTTP a la **API REST en Laravel**.
-6. El backend procesa la solicitud, accede a la base de datos y devuelve una respuesta en formato JSON.
-7. El frontend actualiza la interfaz de manera dinámica sin recargar la página.
-8. El administrador accede a funcionalidades de gestión mediante autenticación y permisos.
+###  Administrador / Socio
+- **Gestión de Destinos:** Crear, editar y eliminar rutas o lugares ecoturísticos.
+- **Gestión de Municipios:** Actualizar la información turística de cada localidad.
+- **Administración de Usuarios:** Controlar el acceso y roles de los usuarios registrados.
+- **Moderación:** Revisar y moderar los comentarios y calificaciones de la comunidad.
+- **Panel de Control:** Visualizar métricas y estadísticas del sistema.
 
 ---
 
-# Demostración (capturas de pantalla opcional)
+##  Flujo del Sistema
 
-La demostración del sistema se realiza en **entorno local (localhost)**.
+El funcionamiento técnico de la plataforma sigue este ciclo de interacción:
 
-Se pueden incluir capturas de pantalla que evidencien:
-- Pantalla de inicio de la aplicación
-- Registro e inicio de sesión de usuarios
-- Listado de rutas ecoturísticas
-- Vista de detalle de un municipio
-- Panel de administración
-- Envío de comentarios
+1. **Acceso:** El usuario ingresa a la aplicación web (React) desde su navegador.
+2. **Carga Iniciada:** El frontend carga la interfaz y los componentes base de manera asíncrona.
+3. **Navegación Pública:** El usuario explora lugares y municipios de forma libre.
+4. **Interacción Protegida:** Para reservar, comentar o marcar favoritos, el sistema solicita autenticación.
+5. **Comunicación API:** El frontend envía solicitudes HTTP (vía Axios) a la API REST en Laravel.
+6. **Procesamiento:** El backend procesa la lógica, consulta la base de datos y devuelve una respuesta estructurada en **JSON**.
+7. **Actualización Dinámica:** El frontend recibe la respuesta y actualiza la UI instantáneamente sin recargar la página (SPA).
 
-> Nota: Las capturas de pantalla son opcionales y se utilizan como evidencia del funcionamiento del sistema.
+---
+
+##  Demostración y Evidencia (Entorno Local)
+
+El sistema opera actualmente en entorno de desarrollo (`localhost`). Para evidencias del funcionamiento, se consideran las siguientes vistas críticas:
+
+- **Home Page:** Interfaz de bienvenida con buscador y destacados.
+- **Auth:** Formularios de Registro e Inicio de sesión.
+- **Catálogo:** Listado dinámico de destinos con filtros por categoría.
+- **Detalle de Lugar:** Vista completa con galería de imágenes, mapa y sección de reseñas.
+- **Dashboard Admin:** Panel privado para la gestión de recursos y usuarios.
+
+> *Nota: Las capturas de pantalla pueden adjuntarse en la carpeta `/docs/screenshots` para mayor soporte visual.*
+
+---
+*Documentación de flujo y casos de uso - EcoAventura 2026*
