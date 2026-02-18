@@ -5,28 +5,68 @@
 |Carlos Daniel Taborda Garzon        |ctabordagarzon@gmail.com                          |+57 300 7971407      |
 |Maikel Tamayo García                |maikelfox8400@gmail.com                           |+57 323 4021020      |
 
-# Licencia del proyecto
+#  Licencias y Referencias - EcoAventura
 
-El proyecto **EcoAventura** se distribuye bajo la licencia **MIT**, la cual permite el uso, copia, modificación y distribución del software, siempre y cuando se incluya el aviso de copyright y la licencia original.
-
-Esta licencia fue seleccionada por su simplicidad y compatibilidad con proyectos académicos y de código abierto, facilitando el aprendizaje, la reutilización del código y la colaboración entre desarrolladores.
+Este documento detalla los aspectos legales, licencias de software y referencias técnicas utilizadas en el desarrollo del proyecto **EcoAventura**.
 
 ---
 
-# Referencias o proyectos relacionados
+##  Licencia Principal
+El proyecto se distribuye bajo la **Licencia MIT** (Massachusetts Institute of Technology License).
 
-El desarrollo del proyecto **EcoAventura** se apoyó en el uso de documentación oficial, buenas prácticas y proyectos de referencia relacionados con las tecnologías utilizadas:
+Esta licencia es una de las más permisivas en el ecosistema de código abierto y permite:
+- ✅ **Uso libre** del software para cualquier propósito.
+- ✅ **Modificación** del código fuente.
+- ✅ **Distribución** de copias del software.
+- ✅ **Uso comercial** del proyecto.
 
-- **Laravel**  
-  Documentación oficial de Laravel para el desarrollo de APIs REST y aplicaciones web.
+*Condición: Se debe conservar siempre el aviso de derechos de autor y la copia de la licencia original en todas las versiones sustanciales del software.*
 
-- **React**  
-  Documentación oficial de React para la construcción de interfaces de usuario basadas en componentes.
+---
 
-- **Git y GitHub**  
-  Uso de control de versiones distribuido y repositorios para la gestión del código fuente y la documentación del proyecto.
+##  Licencias de Dependencias
+El proyecto utiliza una pila tecnológica moderna basada en librerías de código abierto compatibles con la licencia principal.
 
-- **Proyectos académicos similares**  
-  Aplicaciones web orientadas al turismo y ecoturismo utilizadas como referencia para el diseño funcional y la experiencia de usuario.
+### Backend
+- **Laravel:** Licencia MIT
+- **Spatie Laravel Permission:** Licencia MIT
+- **Laravel Sanctum / JWT:** Licencia MIT
 
-Estas referencias permitieron aplicar estándares de desarrollo modernos y estructurar el proyecto de acuerdo con buenas prácticas de la industria.
+### Frontend
+- **React:** Licencia MIT
+- **React Router DOM:** Licencia MIT
+- **Axios:** Licencia MIT
+- **TailwindCSS:** Licencia MIT
+- **Vite:** Licencia MIT
+- **Leaflet:** Licencia BSD-2-Clause
+- **FontAwesome:** Licencia libre para proyectos open source
+
+---
+
+##  Consideraciones Normativas y Seguridad
+El desarrollo del sistema se ha regido por principios de calidad y protección de la información:
+
+1. **Seguridad de la Información:** Aplicación de los pilares de Confidencialidad, Integridad y Disponibilidad (CID).
+2. **Desarrollo Seguro:** Implementación de buenas prácticas para mitigar vulnerabilidades comunes en aplicaciones web.
+3. **Privacidad:** Cumplimiento con principios básicos de protección de datos personales y manejo responsable de la información. El sistema no almacena datos sensibles innecesarios.
+
+---
+
+##  Referencias y Base Técnica
+
+### Normativas y Técnicas
+- [Documentación oficial de Laravel](https://laravel.com/docs)
+- [Documentación oficial de React](https://reactjs.org/)
+- [Vite Guide](https://vitejs.dev/)
+- [Principios OWASP](https://owasp.org/) para seguridad web.
+- Estándares de **Arquitectura REST** para el diseño de la API.
+
+### Proyectos Relacionados
+Aunque existen plataformas de turismo digital generales, **Conexión Eco Risaralda** se diferencia por su enfoque especializado en:
+- Promover el ecoturismo en los **14 municipios de Risaralda**.
+- Gestión de roles diferenciados para administradores y operadores turísticos locales.
+- Fomento de la visibilidad de destinos naturales de la región.
+
+---
+*Este proyecto es un esfuerzo por integrar la tecnología con el turismo sostenible en el departamento de Risaralda.*
+
