@@ -1,6 +1,6 @@
 #  Historias de Usuario - EcoAventura
 
-Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**, estructuradas bajo el estándar INVEST y adaptadas a la funcionalidad real del sistema.
+Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**.
 
 ---
 
