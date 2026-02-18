@@ -12,42 +12,66 @@ http://localhost:8000/api
 
 ## Endpoints principales
 
-### Autenticación
-
+## Autenticación (Público)
 | Método | Endpoint | Descripción |
-|------|--------|-------------|
-| POST | `/login` | Inicio de sesión de usuarios |
-| POST | `/register` | Registro de nuevos usuarios |
-| POST | `/logout` | Cierre de sesión |
-
-### Usuarios
-
-| Método | Endpoint | Descripción |
-|------|--------|-------------|
-| GET | `/users` | Listar usuarios |
-| GET | `/users/{id}` | Obtener usuario por ID |
-| PUT | `/users/{id}` | Actualizar información del usuario |
-| DELETE | `/users/{id}` | Eliminar usuario |
-
-### Rutas Ecoturísticas
-
-| Método | Endpoint | Descripción |
-|------|--------|-------------|
-| GET | `/rutas` | Listar rutas ecoturísticas |
-| POST | `/rutas` | Crear una nueva ruta |
-| GET | `/rutas/{id}` | Obtener detalle de una ruta |
-| PUT | `/rutas/{id}` | Actualizar ruta |
-| DELETE | `/rutas/{id}` | Eliminar ruta |
-
-### Comentarios
-
-| Método | Endpoint | Descripción |
-|------|--------|-------------|
-| GET | `/comentarios` | Listar comentarios |
-| POST | `/comentarios` | Registrar un comentario |
-| DELETE | `/comentarios/{id}` | Eliminar comentario |
+| :--- | :--- | :--- |
+| `POST` | `/login` | Inicia sesión y devuelve un `access_token`. |
+| `POST` | `/register` | Registra un nuevo usuario en la plataforma. |
+| `POST` | `/password/email` | Envía un enlace de recuperación de contraseña. |
+| `POST` | `/password/reset` | Actualiza la contraseña usando un token de recuperación. |
 
 ---
+
+##  Perfil y Usuario (Protegido)
+*Requiere `Authorization: Bearer [token]`*
+
+| Método | Endpoint | Descripción |
+| :--- | :--- | :--- |
+| `GET` | `/me` | Obtiene la información detallada del usuario autenticado. |
+| `POST` | `/me/profile` | Actualiza datos del perfil (nombre, bio) y carga de avatar. |
+| `PUT` | `/me/password` | Cambia la contraseña del usuario actual. |
+| `POST` | `/logout` | Invalida el token actual y cierra la sesión. |
+
+---
+
+##  Lugares y Destinos
+| Método | Endpoint | Acceso | Descripción |
+| :--- | :--- | :--- | :--- |
+| `GET` | `/places` | Público | Lista todos los lugares turísticos activos. |
+| `GET` | `/places/{id}` | Público | Obtiene los detalles, fotos y reseñas de un lugar. |
+| `GET` | `/categories` | Público | Lista las categorías (Ecoturismo, Glamping, etc.). |
+| `POST` | `/places` | Protegido | Crea un nuevo lugar (Solo socios/admins). |
+| `POST` | `/places/{id}/chat` | Público | Consulta al Chatbot especializado de ese lugar. |
+
+---
+
+##  Interacción y Social (Protegido)
+| Método | Endpoint | Descripción |
+| :--- | :--- | :--- |
+| `POST` | `/places/{id}/reviews` | Publica una reseña y calificación para un lugar. |
+| `GET` | `/favorites` | Lista los lugares guardados como favoritos del usuario. |
+| `POST` | `/favorites` | Agrega un lugar a favoritos (body: `place_id`). |
+| `DELETE` | `/favorites/{id}` | Elimina un lugar de la lista de favoritos. |
+| `GET` | `/notifications` | Lista de notificaciones (respuestas a solicitudes, etc.). |
+
+---
+
+##  Administración (Solo Admin)
+| Método | Endpoint | Descripción |
+| :--- | :--- | :--- |
+| `GET` | `/admin/dashboard` | Obtiene métricas y estadísticas del sistema. |
+| `GET` | `/admin/users` | Lista y gestión de todos los usuarios registrados. |
+| `GET` | `/admin/places/pending` | Lista de lugares que requieren aprobación para ser públicos. |
+| `PATCH` | `/admin/partner-requests/{id}/approve` | Aprueba la solicitud de un usuario para ser socio. |
+| `GET` | `/admin/reviews` | Monitor de todos los comentarios para moderación. |
+
+---
+
+##  Notas de Implementación
+1. **Headers:** Asegúrate de enviar `Accept: application/json` en todas las peticiones.
+2. **Imágenes:** El endpoint `/me/profile` acepta `multipart/form-data` para procesar la subida del avatar.
+3. **CORS:** La API está configurada para permitir peticiones desde el origen del frontend (usualmente `http://localhost:5173`).
+
 
 # Mensajes asíncronos
 
