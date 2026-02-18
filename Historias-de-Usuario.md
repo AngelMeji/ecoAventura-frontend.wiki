@@ -145,7 +145,7 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 
 
 
-## HU012 - Notificaciones 
+## HU08 - Notificaciones 
 
 | *Elemento*                         | *Descripción*                                                                                       |
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
@@ -164,7 +164,7 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 
 ---
 
-## HU013 - Multiplataforma (Web y Móvil)
+## HU09 - Multiplataforma (Web y Móvil)
 
 | *Elemento*                         | *Descripción*                                                                                       |
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
@@ -183,7 +183,7 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 
 ---
 
-## HU014 - Accesibilidad e inclusión
+## HU010 - Accesibilidad e inclusión
 
 | *Elemento*                         | *Descripción*                                                                                       |
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
@@ -202,7 +202,7 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 
 ---
 
-## HU015 - Estadísticas de visitas
+## HU011 - Estadísticas de visitas
 
 | *Elemento*                         | *Descripción*                                                                                       |
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
