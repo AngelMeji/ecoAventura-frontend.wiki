@@ -7,7 +7,7 @@
 
 #  Licencias y Referencias - EcoAventura
 
-Este documento detalla los aspectos legales, licencias de software y referencias técnicas utilizadas en el desarrollo del proyecto **EcoAventura**.
+Este espacio detalla los aspectos legales, licencias de software y referencias técnicas utilizadas en el desarrollo del proyecto **EcoAventura**.
 
 ---
 
