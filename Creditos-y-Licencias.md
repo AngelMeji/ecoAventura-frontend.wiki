@@ -62,7 +62,7 @@ El desarrollo del sistema se ha regido por principios de calidad y protección d
 - Estándares de **Arquitectura REST** para el diseño de la API.
 
 ### Proyectos Relacionados
-Aunque existen plataformas de turismo digital generales, **Conexión Eco Risaralda** se diferencia por su enfoque especializado en:
+Aunque existen plataformas de turismo digital generales, **EcoAventura** se diferencia por su enfoque especializado en:
 - Promover el ecoturismo en los **14 municipios de Risaralda**.
 - Gestión de roles diferenciados para administradores y operadores turísticos locales.
 - Fomento de la visibilidad de destinos naturales de la región.
