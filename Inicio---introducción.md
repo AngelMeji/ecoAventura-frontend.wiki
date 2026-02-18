@@ -11,8 +11,50 @@ Promover la oferta de servicios ecoturísticos a través de un directorio de soc
 Ofrecer información confiable sobre rutas ecológicas, municipios y actividades en la región.
 Integrar herramientas interactivas como mapas y calificaciones para mejorar la toma de decisiones de los viajeros.
 
-# Estado del Proyecto
-nuestro proyecto de ecoturismo en Risaralda está en la fase de planificación y estructuración. Ya definimos los objetivos, funcionalidades principales y la estructura general de la plataforma. Actualmente, estamos organizando los módulos clave, como el mapa interactivo, el directorio de socios comerciales y las páginas de los municipios. El siguiente paso es definir el stack tecnológico y comenzar con los primeros prototipos de diseño para luego pasar al desarrollo.
+##  Estatus Actual del proyecto: **Fase de Pruebas y Optimización**
+
+El proyecto ha superado las etapas de planificación, diseño y desarrollo estructural. Actualmente, el sistema es funcional y se encuentra en un periodo de **QA (Aseguramiento de Calidad), corrección de errores y optimización de rendimiento** antes del lanzamiento oficial.
+
+###  Hitos Completados
+- **Arquitectura Base:** Backend (Laravel 11) y Frontend (React + Vite) totalmente integrados.
+- **Módulos Core:** Chatbot con IA, Gestión de Lugares, Sistema de Reseñas y Favoritos 100% funcionales.
+- **Gestión de Usuarios:** Roles de Admin, Socio y Usuario final implementados y probados.
+- **Infraestructura de Datos:** Base de datos migrada y optimizada con índices y relaciones complejas.
+
+---
+
+##  Módulos en Organización
+Estamos trabajando activamente en la definición detallada de los siguientes componentes:
+
+1. **Mapa Interactivo:** Visualización geográfica de los destinos ecoturísticos de la región.
+2. **Directorio de Socios Comerciales:** Espacio para que operadores locales gestionen sus servicios y visibilidad.
+3. **Páginas de Municipios:** Secciones especializadas para cada uno de los 14 municipios del departamento.
+4. **Chatbot Especializado:** Integración de IA para asistencia personalizada en tiempo real.
+
+---
+
+##  Próximos Pasos (Finalización)
+
+Para concluir el ciclo de desarrollo, el equipo se enfocará en:
+
+1. **Pruebas de Usuario (UAT):** Validación de flujos críticos (registro, publicación de lugares, chat) para asegurar una experiencia sin errores.
+2. **Optimización de Carga:** Mejora en el tiempo de respuesta de las imágenes y consultas pesadas a la base de datos.
+3. **Pulido de UI/UX:** Ajustes finales en micro-interacciones y diseño responsivo para dispositivos móviles.
+4. **Seguridad Final:** Auditoría de endpoints y permisos para garantizar la integridad de los datos de los 14 municipios.
+
+---
+
+##  Resumen de Progreso
+| Fase | Estado | Descripción |
+| :--- | :--- | :--- |
+| **Planificación** | ✅ Finalizado | Definición y lógica completada. |
+| **Diseño** | ✅ Finalizado | Interfaz implementada en React. |
+| **Desarrollo** | ✅ Finalizado | Código core y API integrados. |
+| **Pruebas/QA** | 🟡 En Progreso | Depuración y optimización final. |
+
+---
+*Documento actualizado al: 17 de febrero de 2026*
+
 
 # Stack Tecnológico
 
@@ -46,13 +88,6 @@ El proyecto **EcoAventura** utiliza un stack tecnológico moderno orientado al d
 - **Configuración mediante variables de entorno (.env)**
 
 
-# Participantes (Nombre, Correo, Contacto)
-
-|Nombre                              |Correo                                            |Teléfono             |
-|------------------------------------|--------------------------------------------------|---------------------|
-|José Ángel Mejía Medina             |joseangelmejiamedina@gmail.com                    |+57 322 5602635      |
-|Carlos Daniel Taborda Garzon        |ctabordagarzon@gmail.com                          |+57 300 7971407      |
-|Maikel Tamayo García                |maikelfox8400@gmail.com                           |+57 323 4021020      |
 
 
  
