@@ -1,6 +1,6 @@
 #  Seguridad del Sistema - EcoAventura
 
-Este documento detalla las medidas de seguridad, contratos entre servicios e historias de arquitectura implementadas para proteger la plataforma **EcoAventura**.
+Este espacio detalla las medidas de seguridad, contratos entre servicios e historias de arquitectura implementadas para proteger la plataforma **EcoAventura**.
 
 ---
 
