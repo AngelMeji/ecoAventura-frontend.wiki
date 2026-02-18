@@ -1,14 +1,15 @@
 # Risaralda EcoAventura
 
 # Descripción General
-El proyecto consiste en el desarrollo de una plataforma digital interactiva para promover el ecoturismo en Risaralda, Colombia. Este sitio web conectará a turistas, viajeros y amantes de la naturaleza con experiencias auténticas en la región, brindando información detallada sobre destinos, rutas ecológicas, hospedajes y servicios turísticos sostenibles.
+El proyecto consiste en el desarrollo de una plataforma digital interactiva para promover el ecoturismo en Risaralda, Colombia. Este sitio web conectará a turistas, viajeros y amantes de la naturaleza con experiencias auténticas en la región, brindando información detallada sobre destinos.
 La página estará diseñada con un enfoque en la experiencia del usuario (UX), asegurando navegación intuitiva, acceso rápido a la información y herramientas interactivas que faciliten la planificación de viajes ecológicos.
 
 # Objetivo (porque se creo)
 Fomentar el turismo sostenible y la conservación de los recursos naturales en Risaralda.
 Crear un ecosistema digital donde turistas y empresarios del sector puedan interactuar.
-Promover la oferta de servicios ecoturísticos a través de un directorio de socios comerciales.
-Ofrecer información confiable sobre rutas ecológicas, municipios y actividades en la región.
+
+Ofrecer información confiable sobre rutas ecológica.
+
 Integrar herramientas interactivas como mapas y calificaciones para mejorar la toma de decisiones de los viajeros.
 
 ##  Estatus Actual del proyecto: **Fase de Pruebas y Optimización**
