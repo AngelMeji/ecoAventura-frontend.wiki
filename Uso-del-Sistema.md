@@ -1,6 +1,6 @@
 #  Casos de Uso y Flujo del Sistema - EcoAventura
 
-Este documento detalla los casos de uso principales para los distintos roles de usuario y describe el flujo de funcionamiento técnico de la plataforma **EcoAventura**.
+Este espacio detalla los casos de uso principales para los distintos roles de usuario y describe el flujo de funcionamiento técnico de la plataforma **EcoAventura**.
 
 ---
 
