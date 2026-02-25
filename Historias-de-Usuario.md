@@ -1,13 +1,13 @@
 #  Historias de Usuario - EcoAventura
 
-Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**.
+Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**, estructuradas bajo el estándar INVEST y adaptadas a la funcionalidad real del sistema.
 
 ---
 ##  Índice de Historias de Usuario
 
 | ID | Historia | Resumen |
 | :--- | :--- | :--- |
-| **HU001** | [Registro e Inicio de Sesión](#HU001---registro-e-inicio-de-sesión) | Permite a los usuarios registrarse e iniciar sesión para acceder a su perfil y guardar favoritos. |
+| **HU001** | [Registro e Inicio de Sesión](#hu001---registro-e-inicio-de-sesión) | Permite a los usuarios registrarse e iniciar sesión para acceder a su perfil y guardar favoritos. |
 | **HU002** | [Exploración de Destinos](#hu002---exploración-de-destinos-ecoturísticos) | Listado de sitios ecoturísticos de Risaralda con fotos, descripciones y categorías. |
 | **HU003** | [Filtros por Categoría](#hu003---filtros-por-categoría) | Búsqueda eficiente mediante filtros dinámicos basados en categorías reales. |
 | **HU004** | [Mapa Interactivo](#hu004---mapa-interactivo-y-geolocalización) | Visualización geográfica de los destinos mediante un mapa interactivo con marcadores. |
@@ -23,7 +23,7 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 
 ##  Rol: Turista / Usuario Final
 
-### ## HU001 - Registro e Inicio de Sesión
+### HU001 - Registro e Inicio de Sesión
 
 | *Elemento*                         | *Descripción*                                                                                       |
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
@@ -42,7 +42,7 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 
 ---
 
-### ## HU002 - Exploración de Destinos Ecoturísticos
+### HU002 - Exploración de Destinos Ecoturísticos
 
 | *Elemento*                         | *Descripción*                                                                                       |
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
@@ -61,7 +61,7 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 
 ---
 
-### ## HU003 - Filtros por Categoría
+### HU003 - Filtros por Categoría
 
 | *Elemento*                         | *Descripción*                                                                                       |
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
@@ -80,7 +80,7 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 
 ---
 
-### ## HU004 - Mapa Interactivo y Geolocalización
+### HU004 - Mapa Interactivo y Geolocalización
 
 | *Elemento*                         | *Descripción*                                                                                       |
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
@@ -99,7 +99,7 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 
 ---
 
-### ## HU005 - Calificación y Comentarios
+### HU005 - Calificación y Comentarios
 
 | *Elemento*                         | *Descripción*                                                                                       |
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
@@ -118,7 +118,7 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 
 ---
 
-### ## HU006 - Asistente Virtual (Chatbot IA)
+### HU006 - Asistente Virtual (Chatbot IA)
 
 | *Elemento*                         | *Descripción*                                                                                       |
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
@@ -137,9 +137,66 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 
 ---
 
+### HU008 - Notificaciones
+
+| *Elemento*                         | *Descripción*                                                                                       |
+|--------------------------------------|-------------------------------------------------------------------------------------------------------|
+| Notificaciones personalizadas        | Como usuario registrado, quiero recibir notificaciones sobre mi solicitud de socio. |
+| *Criterios de aceptación*          | - Poder cerrar la notificación.<br>- Envío por email o push.<br>- Contenido relevante y claro. |
+| *Prototipo de la información detallada* | [Enlace o imagen del prototipo aquí] |
+
+| Criterio      | Revisión                                                                                 |
+|---------------|------------------------------------------------------------------------------------------|
+| Independiente | Funciona de forma modular.                                                              |
+| Negociable    | Canales y formato pueden adaptarse.                                                      |
+| Valiosa       | Mantiene a los usuarios informados.                                                      |
+| Estimable     | Definición clara de triggers y formatos.                                                 |
+| Pequeña       | Implementación por tipos de notificación.                                                |
+| Testeable     | Pruebas de envío y recepción en cada canal.                                              |
+
+---
+
+### HU009 - Multiplataforma (Web y Móvil)
+
+| *Elemento*                         | *Descripción*                                                                                       |
+|--------------------------------------|-------------------------------------------------------------------------------------------------------|
+| Multiplataforma (Web y Móvil)        | Como usuario, quiero acceder desde la web y la app móvil para mayor comodidad. |
+| *Criterios de aceptación*          | - Funcionalidades clave disponibles en ambas plataformas.<br>- Sincronización de datos y acciones.<br>- Diseño adaptativo a pantalla.<br>- Pruebas en diferentes dispositivos. |
+| *Prototipo de la información detallada* | [Enlace o imagen del prototipo aquí] |
+
+| Criterio      | Revisión                                                                                 |
+|---------------|------------------------------------------------------------------------------------------|
+| Independiente | Desarrollo paralelo de web y móvil.                                                     |
+| Negociable    | Nivel de paridad de funciones puede variar.                                             |
+| Valiosa       | Aumenta la comodidad y alcance.                                                          |
+| Estimable     | Basado en módulos y funcionalidades definidas.                                            |
+| Pequeña       | Divisible por entorno (web/app).                                                         |
+| Testeable     | Pruebas en navegadores y sistemas operativos.                                            |
+
+---
+
+### HU010 - Accesibilidad e Inclusión
+
+| *Elemento*                         | *Descripción*                                                                                       |
+|--------------------------------------|-------------------------------------------------------------------------------------------------------|
+| Accesibilidad e Inclusión          | Como usuario con discapacidad, quiero que la plataforma sea accesible y fácil de navegar. |
+| *Criterios de aceptación*          | - Compatible con lectores de pantalla.<br>- Contraste de colores adecuado.<br>- Textos alternativos en imágenes. |
+| *Prototipo de la información detallada* | [Enlace o imagen del prototipo aquí] |
+
+| Criterio      | Revisión                                                                                 |
+|---------------|------------------------------------------------------------------------------------------|
+| Independiente | Implementable en paralelo con otras funciones.                                           |
+| Negociable    | Detalles técnicos pueden ajustarse manteniendo accesibilidad.                           |
+| Valiosa       | Garantiza el acceso a todos los usuarios.                                                |
+| Estimable     | Basado en estándares WCAG.                                                               |
+| Pequeña       | Alcance limitado a pautas de accesibilidad.                                              |
+| Testeable     | Verificable con herramientas automáticas y pruebas de usuario.                           |
+
+---
+
 ##  Rol: Administrador del Sistema
 
-### ## HU007 - Panel de Moderación y Gestión
+### HU007 - Panel de Moderación y Gestión
 
 | *Elemento*                         | *Descripción*                                                                                       |
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
@@ -157,83 +214,23 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 | Testeable     | Verificable realizando acciones de moderación y viendo el cambio reflejado.              |
 
 ---
-*Documentación técnica de historias de usuario - EcoAventura 2026*
 
-
-
-
-## HU08 - Notificaciones 
+### HU011 - Estadísticas de Visitas
 
 | *Elemento*                         | *Descripción*                                                                                       |
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
-| Notificaciones personalizadas        | Como usuario registrado, quiero recibir notificaciones sobre mi solicitud de socio.    |
-| *Criterios de aceptación*          | - Poder cerrar la notificacion.<br>- Envío por email o push.<br>- Contenido relevante y claro. |
-| *Prototipo de la información detallada* | [Enlace o imagen del prototipo aquí]                                                                 |
+| Estadísticas de visitas          | Como administrador, quiero visualizar estadísticas sobre los sitios más visitados y comentarios. |
+| *Criterios de aceptación*          | - Panel con gráficos/estadísticas de visitas.<br>- Filtros por categoría y popularidad.<br>- Sección de comentarios. |
+| *Prototipo de la información detallada* | [Enlace o imagen del prototipo aquí] |
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
-| Independiente | Funciona de forma modular.                                                               |
-| Negociable    | Canales y formato pueden adaptarse.                                                      |
-| Valiosa       | Mantiene a los usuarios informados.                                                      |
-| Estimable     | Definición clara de triggers y formatos.                                                 |
-| Pequeña       | Implementación por tipos de notificación.                                                |
-| Testeable     | Pruebas de envío y recepción en cada canal.                                              |
-
----
-
-## HU09 - Multiplataforma (Web y Móvil)
-
-| *Elemento*                         | *Descripción*                                                                                       |
-|--------------------------------------|-------------------------------------------------------------------------------------------------------|
-| Multiplataforma (Web y Móvil)        | Como usuario, quiero acceder desde la web y la app móvil para mayor comodidad.                       |
-| *Criterios de aceptación*          | - Funcionalidades clave disponibles en ambas plataformas.<br>- Sincronización de datos y acciones.<br>- Diseño adaptativo a pantalla.<br>- Pruebas en diferentes dispositivos. |
-| *Prototipo de la información detallada* | [Enlace o imagen del prototipo aquí]                                                                 |
-
-| Criterio      | Revisión                                                                                 |
-|---------------|------------------------------------------------------------------------------------------|
-| Independiente | Desarrollo paralelo de web y móvil.                                                      |
-| Negociable    | Nivel de paridad de funciones puede variar.                                              |
-| Valiosa       | Aumenta la comodidad y alcance.                                                          |
-| Estimable     | Basado en módulos y funcionalidades definidas.                                           |
-| Pequeña       | Divisible por entorno (web/app).                                                         |
-| Testeable     | Pruebas en navegadores y sistemas operativos.                                            |
-
----
-
-## HU010 - Accesibilidad e inclusión
-
-| *Elemento*                         | *Descripción*                                                                                       |
-|--------------------------------------|-------------------------------------------------------------------------------------------------------|
-| Accesibilidad e inclusión            | Como usuario con discapacidad, quiero que la plataforma sea accesible y fácil de navegar.             |
-| *Criterios de aceptación*          | - Compatible con lectores de pantalla.<br>- Contraste de colores adecuado.<br>- Textos alternativos en imágenes. |
-| *Prototipo de la información detallada* | [Enlace o imagen del prototipo aquí]                                                                 |
-
-| Criterio      | Revisión                                                                                 |
-|---------------|------------------------------------------------------------------------------------------|
-| Independiente | Implementable en paralelo con otras funciones.                                           |
-| Negociable    | Detalles técnicos pueden ajustarse manteniendo accesibilidad.                            |
-| Valiosa       | Garantiza el acceso a todos los usuarios.                                                |
-| Estimable     | Basado en estándares WCAG.                                                               |
-| Pequeña       | Alcance limitado a pautas de accesibilidad.                                              |
-| Testeable     | Verificable con herramientas automáticas y pruebas de usuario.                           |
-
----
-
-## HU011 - Estadísticas de visitas
-
-| *Elemento*                         | *Descripción*                                                                                       |
-|--------------------------------------|-------------------------------------------------------------------------------------------------------|
-| Estadísticas de visitas              | Como administrador, quiero visualizar estadísticas sobre los sitios más visitados y comentarios.      |
-| *Criterios de aceptación*          | - Panel con gráficos/estadisticas de visitas.<br>- Filtros por categoría y popularidad.<br>- Sección de comentarios .|
-| *Prototipo de la información detallada* | [Enlace o imagen del prototipo aquí]                                                                 |
-
-| Criterio      | Revisión                                                                                 |
-|---------------|------------------------------------------------------------------------------------------|
-| Independiente | Desarrollable como módulo aparte.                                                        |
+| Independiente | Desarrollable como módulo aparte.                                                       |
 | Negociable    | Métricas y formatos de visualización pueden adaptarse.                                   |
-| Valiosa       | Proporciona datos para la toma de decisiones estratégicas.                                |
+| Valiosa       | Proporciona datos para la toma de decisiones estratégicas.                               |
 | Estimable     | Definición clara de métricas y flujos.                                                   |
-| Pequeña       | Funcionalidad acotada y modular.                                                         |
-| Testeable     | Pruebas con datos reales o simulados.|
+| Pequeña       | Funcionalidad acotada y modular.                                                        |
+| Testeable     | Pruebas con datos reales o simulados.                                                   |
 
+---
 *Historias de Usuario validadas para el Proyecto EcoAventura - 2026*
