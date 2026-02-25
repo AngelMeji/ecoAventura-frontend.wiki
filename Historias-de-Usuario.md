@@ -29,7 +29,7 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Registro e Inicio de Sesión          | Como turista, quiero registrarme e iniciar sesión para acceder a mi perfil y guardar mis sitios favoritos. |
 | *Criterios de aceptación*          | - Registro con nombre, correo único y contraseña.<br>- Inicio de sesión seguro con entrega de token JWT/Sanctum.<br>- El usuario puede cerrar sesión invalidando el token.<br>- Acceso al perfil personal tras autenticación. |
-| *Prototipo de la información detallada* | [Ver Prototipo en Figma/Diseño]                                                                     |
+| *Prototipo de la información detallada* |<img width="800" height="500" alt="Captura de pantalla 2026-02-25 080604" src="https://github.com/user-attachments/assets/2103240c-e3e8-45d3-92cf-a39d56c0c512" /><img width="500" height="500" alt="Captura de pantalla 2026-02-03 083430" src="https://github.com/user-attachments/assets/cb1db61f-d5df-4e6b-8ba9-6b8f24924188" />|
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
@@ -48,7 +48,7 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Visualización de Sitios              | Como usuario, quiero ver un listado de los sitios ecoturísticos de Risaralda con sus fotos y descripciones. |
 | *Criterios de aceptación*          | - Listado con tarjetas que incluyen imagen, título y descripción corta.<br>- Despliegue de categorías de cada sitio.<br>- Acceso al detalle completo del lugar al hacer clic. |
-| *Prototipo de la información detallada* | [Ver Prototipo en Figma/Diseño]                                                                     |
+| *Prototipo de la información detallada* |<img width="802" height="766" alt="Captura de pantalla 2026-02-11 115439" src="https://github.com/user-attachments/assets/a1eb8ded-859d-42c9-a47d-dde3c4d1a7db" /><img width="917" height="799" alt="Captura de pantalla 2026-02-25 084704" src="https://github.com/user-attachments/assets/44458316-d7e8-4731-a0db-dbd5e218e45f" /> |
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
@@ -67,7 +67,8 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Filtros de Búsqueda                  | Como usuario, quiero filtrar sitios por categorías para encontrar rápidamente lo que busco.        |
 | *Criterios de aceptación*          | - Filtros dinámicos basados en categorías reales (Glamping, Senderismo, etc.).<br>- Actualización instantánea del listado al seleccionar categorías.<br>- Funcionamiento óptimo en dispositivos móviles. |
-| *Prototipo de la información detallada* | [Ver Prototipo en Figma/Diseño]                                                                     |
+| *Prototipo de la información detallada* | <img width="1888" height="441" alt="Captura de pantalla 2026-02-10 092501" src="https://github.com/user-attachments/assets/0cd8f9f0-92bb-4131-a6d1-96cf0a300c23"/><img width="1887" height="818" alt="image" src="https://github.com/user-attachments/assets/f619a3f6-caea-4227-89ca-cc636393076b" />
+ />|
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
@@ -86,7 +87,7 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Localización Geográfica              | Como usuario, quiero visualizar los sitios en un mapa interactivo para planear mi ruta.            |
 | *Criterios de aceptación*          | - Mapa interactivo (Leaflet) con marcadores de cada destino.<br>- Popups informativos al hacer clic en los marcadores.<br>- Funciones de zoom y desplazamiento fluido. |
-| *Prototipo de la información detallada* | [Ver Prototipo en Figma/Diseño]                                                                     |
+| *Prototipo de la información detallada* | <img width="1656" height="748" alt="image" src="https://github.com/user-attachments/assets/bcc7e325-960e-421f-a770-8cf344dd1a5b" /> <img width="1887" height="818" alt="image" src="https://github.com/user-attachments/assets/f9c4b7f6-df5f-4f8c-94c4-7d16b61655c6" />    |
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
