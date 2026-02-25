@@ -7,7 +7,7 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 
 | ID | Historia | Resumen |
 | :--- | :--- | :--- |
-| **HU001** | [Registro e Inicio de Sesión](#hu001---registro-e-inicio-de-sesión) | Permite a los usuarios registrarse e iniciar sesión para acceder a su perfil y guardar favoritos. |
+| **HU001** | [Registro e Inicio de Sesión](#HU001---registro-e-inicio-de-sesión) | Permite a los usuarios registrarse e iniciar sesión para acceder a su perfil y guardar favoritos. |
 | **HU002** | [Exploración de Destinos](#hu002---exploración-de-destinos-ecoturísticos) | Listado de sitios ecoturísticos de Risaralda con fotos, descripciones y categorías. |
 | **HU003** | [Filtros por Categoría](#hu003---filtros-por-categoría) | Búsqueda eficiente mediante filtros dinámicos basados en categorías reales. |
 | **HU004** | [Mapa Interactivo](#hu004---mapa-interactivo-y-geolocalización) | Visualización geográfica de los destinos mediante un mapa interactivo con marcadores. |
