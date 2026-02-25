@@ -1,12 +1,21 @@
 # Diagrama generales (Diagramas de componentes ,Diagrama de despliegue, Diagrama de Clase, Diagrama de flujo)
 ## Diagrama de componentes:
-![Diagrama de componentes drawio](https://github.com/user-attachments/assets/a48eb662-32dc-45eb-8237-99f0fad68585)
+
+<img width="2295" height="599" alt="Diagrama_de_Componentes" src="https://github.com/user-attachments/assets/1759dc56-5ac1-4285-9686-644a1132295b" />
+
 ## Diagrama de despliegue
-![Diagrama despliegue drawio](https://github.com/user-attachments/assets/617eb05f-7ef6-413c-b6db-5ffbd25c5388)
-##diagrama flujo
-![Diagrama Navegacion EcoAventura drawio](https://github.com/user-attachments/assets/09e12bae-bbe8-444f-b115-26755dc179a3)
-##diagrama de clases
-![EcoAventura_2 drawio](https://github.com/user-attachments/assets/92ad9f8b-0c08-49e7-9492-16d4f75a4eaa)
+
+<img width="752" height="685" alt="Diagrama_de_Despliegue" src="https://github.com/user-attachments/assets/09460f6d-ba81-4bc6-9111-6d55c066b661" />
+
+## Diagrama flujo
+
+<img width="398" height="453" alt="Diagrama_de_Flujo_login" src="https://github.com/user-attachments/assets/bb3621f6-141a-4a45-8163-ba8c4bfb5363" />
+<img width="725" height="571" alt="Diagrama_de_Flujo_CrearLugar" src="https://github.com/user-attachments/assets/c44df7b5-4ad9-4994-95b4-4d8cff9704f4" />
+
+## Diagrama de clases
+
+<img width="752" height="685" alt="Diagrama_de_Clases" src="https://github.com/user-attachments/assets/02bdafe7-9287-402d-af60-e8183be510c6" />
+
 
 # Estilo arquitectónico (Monolito, Microservicio)
 
