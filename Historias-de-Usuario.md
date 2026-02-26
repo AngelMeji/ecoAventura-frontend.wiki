@@ -17,7 +17,8 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 | **HU008** | [Notificaciones](#hu008---notificaciones) | Sistema de avisos personalizados sobre el estado de solicitudes de socio. |
 | **HU009** | [Multiplataforma](#hu009---multiplataforma-web-y-móvil) | Acceso sincronizado y adaptativo desde dispositivos web y móviles. |
 | **HU010** | [Accesibilidad e Inclusión](#hu010---accesibilidad-e-inclusión) | Garantía de acceso para usuarios con discapacidad mediante estándares WCAG. |
-| **HU011** | [Estadísticas de Visitas](#hu011---estadísticas-de-visitas) | Visualización de métricas y popularidad de destinos para administradores. |
+| **HU011** | [Panel de moderación y gestion](#hu011---panel-de-moderación-y-gestión) | Gestión de usuarios y comentarios para administradores. |
+| **HU012** | [Estadísticas de Visitas](#hu012---estadísticas-de-visitas) | Visualización de métricas y popularidad de destinos para administradores. |
 
 ---
 
@@ -87,7 +88,7 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Localización Geográfica              | Como usuario, quiero visualizar los sitios en un mapa interactivo para planear mi ruta.            |
 | *Criterios de aceptación*          | - Mapa interactivo (Leaflet) con marcadores de cada destino.<br>- Popups informativos al hacer clic en los marcadores.<br>- Funciones de zoom y desplazamiento fluido. |
-| *Prototipo de la información detallada* | <img width="1656" height="748" alt="image" src="https://github.com/user-attachments/assets/bcc7e325-960e-421f-a770-8cf344dd1a5b" /> <img width="1887" height="818" alt="image" src="https://github.com/user-attachments/assets/f9c4b7f6-df5f-4f8c-94c4-7d16b61655c6" />    |
+| *Prototipo de la información detallada* | <img width="1656" height="748" alt="image" src="https://github.com/user-attachments/assets/bcc7e325-960e-421f-a770-8cf344dd1a5b" />|
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
@@ -106,7 +107,7 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Sistema de Reseñas                   | Como turista registrado, quiero calificar y dejar comentarios sobre los sitios que visité.         |
 | *Criterios de aceptación*          | - Calificación por estrellas (1 a 5).<br>- Formulario para comentarios de texto.<br>- Visualización pública del promedio de calificaciones.<br>- Permitido solo para usuarios autenticados. |
-| *Prototipo de la información detallada* | [Ver Prototipo en Figma/Diseño]                                                                     |
+| *Prototipo de la información detallada* |<img width="971" height="830" alt="Captura de pantalla 2026-02-10 081013" src="https://github.com/user-attachments/assets/2a3ebc4b-f1ef-463e-8ee6-cc4c8fc7b51c" />|
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
@@ -125,7 +126,7 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Asistente con IA                     | Como usuario, quiero interactuar con un chatbot para resolver dudas sobre un destino específico.   |
 | *Criterios de aceptación*          | - Chat disponible en la página de detalle de cada destino.<br>- Respuestas basadas en la información técnica del lugar.<br>- Interfaz fluida y amigable. |
-| *Prototipo de la información detallada* | [Ver Prototipo en Figma/Diseño]                                                                     |
+| *Prototipo de la información detallada* | <img width="1147" height="717" alt="image" src="https://github.com/user-attachments/assets/ea89264c-3b41-496e-acb0-cc5458700885" />|
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
@@ -144,7 +145,7 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Notificaciones personalizadas        | Como usuario registrado, quiero recibir notificaciones sobre mi solicitud de socio. |
 | *Criterios de aceptación*          | - Poder cerrar la notificación.<br>- Envío por email o push.<br>- Contenido relevante y claro. |
-| *Prototipo de la información detallada* | [Enlace o imagen del prototipo aquí] |
+| *Prototipo de la información detallada* | <img width="431" height="228" alt="image" src="https://github.com/user-attachments/assets/4eeb4dc6-4e4d-4788-b57f-d44c6ecc60fe" />|
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
@@ -163,7 +164,7 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Multiplataforma (Web y Móvil)        | Como usuario, quiero acceder desde la web y la app móvil para mayor comodidad. |
 | *Criterios de aceptación*          | - Funcionalidades clave disponibles en ambas plataformas.<br>- Sincronización de datos y acciones.<br>- Diseño adaptativo a pantalla.<br>- Pruebas en diferentes dispositivos. |
-| *Prototipo de la información detallada* | [Enlace o imagen del prototipo aquí] |
+| *Prototipo de la información detallada* | <img width="348" height="753" alt="image" src="https://github.com/user-attachments/assets/fd8e9e4c-fc06-44dc-96a9-d1221c0f3308" />|
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
@@ -182,7 +183,7 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Accesibilidad e Inclusión          | Como usuario con discapacidad, quiero que la plataforma sea accesible y fácil de navegar. |
 | *Criterios de aceptación*          | - Compatible con lectores de pantalla.<br>- Contraste de colores adecuado.<br>- Textos alternativos en imágenes. |
-| *Prototipo de la información detallada* | [Enlace o imagen del prototipo aquí] |
+| *Prototipo de la información detallada* | <img width="477" height="441" alt="image" src="https://github.com/user-attachments/assets/c9028d43-a58c-4c9a-96be-f3744b968448" />|
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
@@ -197,13 +198,13 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 
 ##  Rol: Administrador del Sistema
 
-### HU007 - Panel de Moderación y Gestión
+### HU011 - Panel de Moderación y Gestión
 
 | *Elemento*                         | *Descripción*                                                                                       |
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Dashboard de Control                 | Como administrador, quiero gestionar usuarios y comentarios para mantener la calidad de la plataforma. |
 | *Criterios de aceptación*          | - Listado completo de usuarios y roles.<br>- Opción para ocultar comentarios inapropiados.<br>- Aprobación de solicitudes de nuevos socios turísticos. |
-| *Prototipo de la información detallada* | [Ver Prototipo de Admin]                                                                            |
+| *Prototipo de la información detallada* | <img width="1017" height="793" alt="image" src="https://github.com/user-attachments/assets/3083cedc-f8e4-4284-81e7-6e847556e07e" /> |
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
@@ -216,13 +217,13 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 
 ---
 
-### HU011 - Estadísticas de Visitas
+### HU012 - Estadísticas de Visitas
 
 | *Elemento*                         | *Descripción*                                                                                       |
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Estadísticas de visitas          | Como administrador, quiero visualizar estadísticas sobre los sitios más visitados y comentarios. |
 | *Criterios de aceptación*          | - Panel con gráficos/estadísticas de visitas.<br>- Filtros por categoría y popularidad.<br>- Sección de comentarios. |
-| *Prototipo de la información detallada* | [Enlace o imagen del prototipo aquí] |
+| *Prototipo de la información detallada* | <img width="1899" height="657" alt="Captura de pantalla 2026-02-25 113743" src="https://github.com/user-attachments/assets/1eca6eea-014f-4da5-abca-c6b08a369a92" /> |
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
