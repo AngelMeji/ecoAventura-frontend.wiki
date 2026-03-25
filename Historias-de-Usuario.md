@@ -3,22 +3,23 @@
 Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**, estructuradas bajo el estándar INVEST y adaptadas a la funcionalidad real del sistema.
 
 ---
+
 ##  Índice de Historias de Usuario
 
 | ID | Historia | Resumen |
 | :--- | :--- | :--- |
-| **HU001** | [Registro e Inicio de Sesión](#hu001---registro-e-inicio-de-sesión) | Permite a los usuarios registrarse e iniciar sesión para acceder a su perfil y guardar favoritos. |
-| **HU002** | [Exploración de Destinos](#hu002---exploración-de-destinos-ecoturísticos) | Listado de sitios ecoturísticos de Risaralda con fotos, descripciones y categorías. |
-| **HU003** | [Filtros por Categoría](#hu003---filtros-por-categoría) | Búsqueda eficiente mediante filtros dinámicos basados en categorías reales. |
-| **HU004** | [Mapa Interactivo](#hu004---mapa-interactivo-y-geolocalización) | Visualización geográfica de los destinos mediante un mapa interactivo con marcadores. |
-| **HU005** | [Calificación y Comentarios](#hu005---calificación-y-comentarios) | Sistema de valoración y reseñas para fomentar la confianza en la comunidad. |
-| **HU006** | [Asistente Virtual (IA)](#hu006---asistente-virtual-chatbot-ia) | Chatbot inteligente (Gemini API) para resolver dudas sobre destinos en tiempo real. |
-| **HU007** | [Panel de Moderación](#hu007---panel-de-moderación-y-gestión) | Herramientas administrativas para gestionar usuarios, comentarios y solicitudes de socios. |
-| **HU008** | [Notificaciones](#hu008---notificaciones) | Sistema de avisos personalizados sobre el estado de solicitudes de socio. |
-| **HU009** | [Multiplataforma](#hu009---multiplataforma-web-y-móvil) | Acceso sincronizado y adaptativo desde dispositivos web y móviles. |
-| **HU010** | [Accesibilidad e Inclusión](#hu010---accesibilidad-e-inclusión) | Garantía de acceso para usuarios con discapacidad mediante estándares WCAG. |
-| **HU011** | [Panel de moderación y gestion](#hu011---panel-de-moderación-y-gestión) | Gestión de usuarios y comentarios para administradores. |
-| **HU012** | [Estadísticas de Visitas](#hu012---estadísticas-de-visitas) | Visualización de métricas y popularidad de destinos para administradores. |
+| [**HU001**](#hu001---registro-e-inicio-de-sesión) | Registro e Inicio de Sesión | Permite a los usuarios registrarse e iniciar sesión para acceder a su perfil y guardar favoritos. |
+| [**HU002**](#hu002---exploración-de-destinos-ecoturísticos) | Exploración de Destinos | Listado de sitios ecoturísticos de Risaralda con fotos, descripciones y categorías. |
+| [**HU003**](#hu003---filtros-por-categoría) | Filtros por Categoría | Búsqueda eficiente mediante filtros dinámicos basados en categorías reales. |
+| [**HU004**](#hu004---mapa-interactivo-y-geolocalización) | Mapa Interactivo | Visualización geográfica de los destinos mediante un mapa interactivo con marcadores. |
+| [**HU005**](#hu005---calificación-y-comentarios) | Calificación y Comentarios | Sistema de valoración y reseñas para fomentar la confianza en la comunidad. |
+| [**HU006**](#hu006---asistente-virtual-chatbot-ia) | Asistente Virtual (IA) | Chatbot inteligente (Gemini API) para resolver dudas sobre destinos en tiempo real. |
+| [**HU007**](#hu007---panel-de-moderación-y-gestión) | Panel de Moderación | Herramientas administrativas para gestionar usuarios, comentarios y solicitudes de socios. |
+| [**HU008**](#hu008---notificaciones) | Notificaciones | Sistema de avisos personalizados sobre el estado de solicitudes de socio. |
+| [**HU009**](#hu009---multiplataforma-web-y-móvil) | Multiplataforma | Acceso sincronizado y adaptativo desde dispositivos web y móviles. |
+| [**HU010**](#hu010---accesibilidad-e-inclusión) | Accesibilidad e Inclusión | Garantía de acceso para usuarios con discapacidad mediante estándares WCAG. |
+| [**HU011**](#hu011---panel-de-moderación-y-gestión) | Panel de moderación y gestion | Gestión de usuarios y comentarios para administradores. |
+| [**HU012**](#hu012---estadísticas-de-visitas) | Estadísticas de Visitas | Visualización de métricas y popularidad de destinos para administradores. |
 
 ---
 
