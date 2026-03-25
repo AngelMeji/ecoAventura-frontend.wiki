@@ -71,7 +71,7 @@ El proyecto **EcoAventura** utiliza un stack tecnológico moderno orientado al d
 ## Backend
 - **Laravel**: Framework PHP para la construcción de APIs REST y lógica de negocio.
 - **PHP**: Lenguaje de programación del lado del servidor.
-- **MySQL / MariaDB**: Sistema de gestión de bases de datos relacional.
+- **MySQL**: Sistema de gestión de bases de datos relacional.
 - **Eloquent ORM**: Manejo de base de datos mediante modelos.
 
 ## Control de versiones y colaboración
