@@ -1,10 +1,9 @@
 # Equipo de desarrollo
-|Nombre                              |Correo                                            |Teléfono             |
-|------------------------------------|--------------------------------------------------|---------------------|
-|José Ángel Mejía Medina             |joseangelmejiamedina@gmail.com                    |+57 322 5602635      |
-|Carlos Daniel Taborda Garzon        |ctabordagarzon@gmail.com                          |+57 300 7971407      |
-|Maikel Tamayo García                |maikelfox8400@gmail.com                           |+57 323 4021020      |
-
+|Nombre                              |Correo                                            |
+|------------------------------------|--------------------------------------------------|
+|José Ángel Mejía Medina             |joseangelmejiamedina@gmail.com                    |
+|Carlos Daniel Taborda Garzon        |ctabordagarzon@gmail.com                          |
+|Maikel Tamayo García                |maikelfox8400@gmail.com                           |
 #  Licencias y Referencias - EcoAventura
 
 Este espacio detalla los aspectos legales, licencias de software y referencias técnicas utilizadas en el desarrollo del proyecto **EcoAventura**.
