@@ -36,10 +36,10 @@ El sistema sigue una arquitectura de **Separación Cliente-Servidor** (Decoupled
 - [x] Sistema de reseñas y calificaciones.
 - [x] Gestión de favoritos.
 
-### Fase 4: Escalabilidad (En progreso 🚀)
+### Fase 4: Escalabilidad (Completado ✅)
 - [x] Preparación estructural para futura migración a microservicios.
-- [ ] Implementación de caché para optimizar la carga de lugares populares.
-- [ ] Integración de WebSockets para notificaciones instantáneas.
+- [x] Implementación de caché para optimizar la carga de lugares populares.
+- [x] Integración de WebSockets para notificaciones instantáneas.
 
 ---
 
