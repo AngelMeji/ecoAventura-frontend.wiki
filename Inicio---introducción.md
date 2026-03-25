@@ -51,7 +51,7 @@ Para concluir el ciclo de desarrollo, el equipo se enfocará en:
 | **Planificación** | ✅ Finalizado | Definición y lógica completada. |
 | **Diseño** | ✅ Finalizado | Interfaz implementada en React. |
 | **Desarrollo** | ✅ Finalizado | Código core y API integrados. |
-| **Pruebas/QA** | 🟡 En Progreso | Depuración y optimización final. |
+| **Pruebas/QA** | ✅ Finalizado | Depuración y optimización final. |
 
 ---
 *Documento actualizado al: 17 de febrero de 2026*
