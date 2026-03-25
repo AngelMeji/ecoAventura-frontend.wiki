@@ -1,44 +1,46 @@
-# Herramientas de monitoreo (Prometheus, Grafana, etc.)
+# Guía de Monitoreo y Pruebas - Plataforma EcoAventura
 
-Actualmente, el proyecto **EcoAventura** se ejecuta únicamente en un **entorno local (localhost)**, por lo que **no se han implementado herramientas de monitoreo avanzadas** como Prometheus o Grafana.
-
-Durante la fase de desarrollo, el monitoreo del sistema se realiza de forma básica mediante:
-- Logs generados por **Laravel**
-- Consola del navegador para el frontend en **React**
-- Herramientas de depuración locales
-
-La implementación de herramientas de monitoreo avanzadas se contempla como una mejora futura para entornos de producción.
+Este documento describe la estrategia integral para asegurar la calidad y el correcto funcionamiento de la plataforma EcoAventura, integrando tanto los procesos técnicos de **Pruebas Automatizadas** como los mecanismos de **Monitoreo Administrativo**.
 
 ---
 
-# Qué se monitorea y por qué
+## 1. Monitoreo de la Plataforma
 
-En el entorno local, se monitorean los siguientes aspectos:
+El monitoreo en EcoAventura se divide en dos capas: la gestión administrativa del contenido y el seguimiento técnico de errores.
 
-- **Errores de aplicación**  
-  Para detectar fallos en la lógica del backend o errores de ejecución en el frontend.
+### 1.1 Panel de Control Administrativo (Dashboard)
+El sistema permite a los administradores monitorear la actividad de la plataforma en tiempo real a través de módulos especializados:
+*   **Monitoreo de Socios (`AdminPartnerRequests`):** Seguimiento del ciclo de vida de los nuevos socios, permitiendo aprobar o rechazar solicitudes basadas en la calidad del lugar propuesto.
+*   **Moderación de Contenido (`AdminReviewsTable`):** Visualización y control de las reseñas de usuarios. Permite ocultar comentarios inapropiados para mantener la integridad de la comunidad.
+*   **Estado de Lugares:** Supervisión de los destinos turísticos, distinguiendo entre borradores, pendientes y publicados.
 
-- **Peticiones a la API**  
-  Para validar que los endpoints respondan correctamente y en los tiempos esperados.
-
-- **Autenticación y sesiones**  
-  Para verificar el correcto funcionamiento del inicio y cierre de sesión de usuarios.
-
-- **Consola del navegador**  
-  Para identificar errores de JavaScript y problemas de consumo de la API.
-
-Este monitoreo permite detectar errores tempranamente durante el desarrollo y mejorar la estabilidad del sistema.
+### 1.2 Registro de Errores y Retroalimentación
+*   **Logs del Frontend:** Se utiliza un sistema de alertas localizadas (en español) y registros en consola (`console.error`) para capturar y diagnosticar fallos en la comunicación con la API.
+*   **Validación en Tiempo Real:** Los formularios (Login, Registro, PlaceForm) monitorean la entrada del usuario y proporcionan retroalimentación inmediata sobre errores de validación, evitando la persistencia de datos corruptos.
 
 ---
 
-# Ejemplos de dashboards o métricas críticas
+## 2. Ecosistema de Pruebas Automatizadas
 
-Debido a que el proyecto se ejecuta en entorno local, **no se cuenta con dashboards visuales ni métricas automatizadas**.
+Las pruebas garantizan que cada cambio en el código no introduzca errores en las funcionalidades existentes.
 
-Sin embargo, de forma manual se revisan métricas básicas como:
-- Respuesta correcta de los endpoints (HTTP 200, 400, 500)
-- Errores registrados en los logs de Laravel
-- Correcta carga de componentes en React
-- Tiempos de respuesta percibidos en la interfaz
+### 2.1 Backend (Integración)
+Se utiliza **Laravel Testing** con **PHPUnit** para validar la lógica de negocio y la seguridad.
+*   **Comando de Ejecución:** `composer test-db` (Realiza migración fresca y ejecuta pruebas).
+*   **Áreas Clave:** Autenticación, control de roles (RBAC), flujo de aprobación de socios y persistencia de imágenes (.webp).
 
-En futuras versiones del proyecto, se evaluará la implementación de dashboards con herramientas como **Prometheus y Grafana** para el monitoreo en tiempo real del sistema.
+### 2.2 Frontend (Unitarias y de Componentes)
+Se emplea **Vitest** y **React Testing Library** para asegurar que la interfaz reaccione correctamente.
+*   **Comandos:**
+    *   `npm run test`: Ejecución en consola.
+    *   `npm run test:ui`: Interfaz gráfica interactiva para depuración.
+*   **Cobertura:** 111 casos de prueba que incluyen validación de formularios, ruteo protegido y persistencia de estados de usuario.
+
+---
+
+## 3. Estándares de Estabilidad
+
+Para que una actualización se considere estable, debe cumplir con:
+1.  **Cero Fallos en Pruebas:** Tanto la suite de Backend como la de Frontend deben pasar al 100%.
+2.  **Validación de Estados HTTP:** Las interacciones deben seguir el estándar (200 OK, 403 Forbidden para errores de permisos, 422 para errores de datos).
+3.  **Localización:** Todos los mensajes de monitoreo y alertas deben estar en español.
