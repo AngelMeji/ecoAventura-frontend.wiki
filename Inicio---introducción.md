@@ -63,9 +63,9 @@ El proyecto **EcoAventura** utiliza un stack tecnológico moderno orientado al d
 
 ## Frontend
 - **React**: Biblioteca para la construcción de interfaces de usuario basadas en componentes.
-- **JavaScript (ES6+)**: Lenguaje principal para la lógica del cliente.
+- **TypeScript**: Lenguaje principal para la lógica del cliente con tipado estático.
 - **HTML5**: Estructuración del contenido web.
-- **CSS3**: Estilización y diseño de la interfaz de usuario.
+- **Tailwind CSS**: Framework de utilidades para la estilización rápida y diseño de la interfaz de usuario.
 - **Axios / Fetch API**: Consumo de servicios REST del backend.
 
 ## Backend
