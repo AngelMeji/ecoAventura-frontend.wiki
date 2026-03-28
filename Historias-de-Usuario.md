@@ -80,7 +80,8 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 | Visualización de Sitios              | Como usuario, quiero ver un listado de los sitios ecoturísticos de Risaralda con sus fotos y descripciones. |
 | *Criterios de aceptación*          | - Listado con tarjetas que incluyen imagen, título y descripción corta.<br>- Despliegue de categorías de cada sitio.<br>- Acceso al detalle completo del lugar al hacer clic. |
 | *Prototipo de la información detallada* |
-<img width="1408" height="901" alt="image" src="https://github.com/user-attachments/assets/eb0b7d3c-b564-46cb-a91e-e9bd779bb3cb" />
+<img width="1386" height="903" alt="image" src="https://github.com/user-attachments/assets/8749e572-c54f-4bb4-a394-e4203f31cc16" />
+
 |
 
 | Criterio      | Revisión                                                                                 |
