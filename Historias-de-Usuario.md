@@ -17,7 +17,7 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 | [**HU007**](#hu007---calificación-y-comentarios) | Calificación y Comentarios | Sistema de valoración y reseñas comunitarias. | Interacción |
 | [**HU008**](#hu008---asistente-virtual-chatbot-ia) | Asistente Virtual (IA) | Chatbot para resolver dudas en tiempo real. | Interacción |
 | [**HU009**](#hu009---moderación-de-reseñas) | Moderación de Reseñas | Gestión de comentarios por administradores. | Administración |
-| [**HU010**](#hu010---panel-de-moderación-y-gestión) | Panel de Moderación | Herramientas para gestionar usuarios y socios. | Administración |
+| [**HU010**](#hu010---panel-gestión) | Panel de Moderación | Herramientas para gestionar usuarios y socios. | Administración |
 | [**HU011**](#hu011---gestión-de-lugares-y-optimización-de-imágenes) | Gestión de Lugares | Creación de destinos con optimización de fotos. | Administración |
 | [**HU012**](#hu012---estadísticas-de-visitas) | Estadísticas de Visitas | Métricas de popularidad y tendencias. | Administración |
 | [**HU013**](#hu013---notificaciones) | Notificaciones | Avisos personalizados sobre estados y solicitudes. | Sistema |
@@ -34,7 +34,10 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Registro e Inicio de Sesión          | Como turista, quiero registrarme e iniciar sesión para acceder a mi perfil y guardar mis sitios favoritos. |
 | *Criterios de aceptación*          | - Registro con nombre, correo único y contraseña.<br>- Inicio de sesión seguro con entrega de token JWT/Sanctum.<br>- El usuario puede cerrar sesión invalidando el token.<br>- Acceso al perfil personal tras autenticación. |
-| *Prototipo de la información detallada* |<img width="800" height="500" alt="Captura de pantalla 2026-02-25 080604" src="https://github.com/user-attachments/assets/2103240c-e3e8-45d3-92cf-a39d56c0c512" /><img width="500" height="500" alt="Captura de pantalla 2026-02-03 083430" src="https://github.com/user-attachments/assets/cb1db61f-d5df-4e6b-8ba9-6b8f24924188" />|
+| *Prototipo de la información detallada* |
+<img width="471" height="774" alt="image" src="https://github.com/user-attachments/assets/eff89e60-a359-4a86-9ae5-ac9dc302101a" />
+<img width="475" height="597" alt="image" src="https://github.com/user-attachments/assets/8c7876bd-ff7d-4be9-97fd-b48a069eeaa3" />
+
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
@@ -53,7 +56,9 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Restablecer acceso                   | Como usuario, quiero recuperar mi acceso al sistema si olvidé mi contraseña mediante un método seguro. |
 | *Criterios de aceptación*          | - Enlace "Olvidé mi contraseña" en la pantalla de login.<br>- Envío de email con token único y temporal.<br>- Formulario de cambio de clave con validaciones de complejidad.<br>- Notificación de éxito al finalizar el proceso. |
-| *Prototipo de la información detallada* | <img width="400" height="300" alt="Vista Reset Password" src="https://github.com/user-attachments/assets/404226d1-447a-426b-876a-360492da54fa" /> |
+| *Prototipo de la información detallada* | 
+<img width="469" height="576" alt="image" src="https://github.com/user-attachments/assets/17bc62ac-a1cd-42a8-bb3b-bb8ecd0ce968" />
+ |
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
@@ -74,7 +79,9 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Visualización de Sitios              | Como usuario, quiero ver un listado de los sitios ecoturísticos de Risaralda con sus fotos y descripciones. |
 | *Criterios de aceptación*          | - Listado con tarjetas que incluyen imagen, título y descripción corta.<br>- Despliegue de categorías de cada sitio.<br>- Acceso al detalle completo del lugar al hacer clic. |
-| *Prototipo de la información detallada* |<img width="802" height="766" alt="Captura de pantalla 2026-02-11 115439" src="https://github.com/user-attachments/assets/a1eb8ded-859d-42c9-a47d-dde3c4d1a7db" /><img width="917" height="799" alt="Captura de pantalla 2026-02-25 084704" src="https://github.com/user-attachments/assets/44458316-d7e8-4731-a0db-dbd5e218e45f" /> |
+| *Prototipo de la información detallada* |
+<img width="1408" height="901" alt="image" src="https://github.com/user-attachments/assets/eb0b7d3c-b564-46cb-a91e-e9bd779bb3cb" />
+|
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
@@ -93,7 +100,9 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Filtros de Búsqueda                  | Como usuario, quiero filtrar sitios por categorías para encontrar rápidamente lo que busco.        |
 | *Criterios de aceptación*          | - Filtros dinámicos basados en categorías reales (Glamping, Senderismo, etc.).<br>- Actualización instantánea del listado al seleccionar categorías.<br>- Funcionamiento óptimo en dispositivos móviles. |
-| *Prototipo de la información detallada* | <img width="1888" height="441" alt="Captura de pantalla 2026-02-10 092501" src="https://github.com/user-attachments/assets/0cd8f9f0-92bb-4131-a6d1-96cf0a300c23"/><img width="1887" height="818" alt="image" src="https://github.com/user-attachments/assets/f619a3f6-caea-4227-89ca-cc636393076b" />|
+| *Prototipo de la información detallada* | 
+<img width="1730" height="450" alt="image" src="https://github.com/user-attachments/assets/8144e5ec-00b3-4052-b01a-cfb65521cedf" />
+|
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
@@ -112,7 +121,9 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Localización Geográfica              | Como usuario, quiero visualizar los sitios en un mapa interactivo para planear mi ruta.            |
 | *Criterios de aceptación*          | - Mapa interactivo (Leaflet) con marcadores de cada destino.<br>- Popups informativos al hacer clic en los marcadores.<br>- Funciones de zoom y desplazamiento fluido. |
-| *Prototipo de la información detallada* | <img width="1656" height="748" alt="image" src="https://github.com/user-attachments/assets/bcc7e325-960e-421f-a770-8cf344dd1a5b" />|
+| *Prototipo de la información detallada* | 
+<img width="1710" height="639" alt="image" src="https://github.com/user-attachments/assets/9a026f08-5ea9-4538-841f-97e8dfe6237d" />
+|
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
@@ -133,7 +144,9 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Mi Lista de Interés                 | Como usuario registrado, quiero guardar sitios en una lista de favoritos para mi próxima aventura. |
 | *Criterios de aceptación*          | - Botón de favorito (corazón) disponible en tarjetas y vista de detalle.<br>- Estado persistente vinculado a la cuenta del usuario.<br>- Sección dedicada en el panel del usuario para ver favoritos.<br>- Opción de quitar favorito con un solo clic. |
-| *Prototipo de la información detallada* | <img width="917" height="799" alt="Favoritos" src="https://github.com/user-attachments/assets/404226d1-447a-426b-876a-360492da54fa" /> |
+| *Prototipo de la información detallada* | 
+<img width="672" height="492" alt="image" src="https://github.com/user-attachments/assets/bb10dfa9-ebe2-4a22-b2b3-41faa59bba3d" />
+ |
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
@@ -192,7 +205,9 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Supervisión de contenido             | Como administrador, quiero moderar las reseñas para asegurar que el feedback sea constructivo y respetuoso. |
 | *Criterios de aceptación*          | - Listado de reseñas reportadas o recientes.<br>- Opción para ocultar reseñas inapropiadas.<br>- El usuario autor del comentario recibe una notificación si su comentario es ocultado. |
-| *Prototipo de la información detallada* | <img width="1017" height="793" alt="Moderación de Reseñas" src="https://github.com/user-attachments/assets/3083cedc-f8e4-4284-81e7-6e847556e07e" /> |
+| *Prototipo de la información detallada* | 
+<img width="1682" height="478" alt="image" src="https://github.com/user-attachments/assets/5b0a03af-8e72-42d3-b249-e0396f06dfcc" />
+ |
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
@@ -205,13 +220,17 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 
 ---
 
-### HU010 - Panel de Moderación y Gestión
+### HU010 - Panel Gestión
 
 | *Elemento*                         | *Descripción*                                                                                       |
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
-| Dashboard de Control                 | Como administrador, quiero gestionar usuarios y comentarios para mantener la calidad de la plataforma. |
+| Dashboard de Control                 | Como administrador, quiero gestionar usuarios para mantener la calidad de la plataforma. |
 | *Criterios de aceptación*          | - Listado completo de usuarios y roles.<br>- Opción para ocultar comentarios inapropiados.<br>- Aprobación de solicitudes de nuevos socios turísticos. |
-| *Prototipo de la información detallada* | <img width="1017" height="793" alt="image" src="https://github.com/user-attachments/assets/3083cedc-f8e4-4284-81e7-6e847556e07e" /> |
+| *Prototipo de la información detallada* | 
+<img width="1672" height="287" alt="image" src="https://github.com/user-attachments/assets/85fc2e03-f7ee-4768-8021-168d8dfc1642" />
+<img width="1388" height="250" alt="image" src="https://github.com/user-attachments/assets/6373adef-b12f-40a1-be36-5470ea970300" />
+
+ |
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
@@ -230,7 +249,11 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Publicación de Destinos              | Como socio o administrador, quiero crear y editar lugares con carga de múltiples imágenes optimizadas.|
 | *Criterios de aceptación*          | - Formulario con múltiples campos (dificultad, coordenadas, temporada).<br>- Carga de hasta 10 fotos con previsualización.<br>- Compresión automática de imágenes (frontend/backend).<br>- Selección de imagen principal para la galería. |
-| *Prototipo de la información detallada* | <img width="1017" height="793" alt="Gestión de Lugares" src="https://github.com/user-attachments/assets/3083cedc-f8e4-4284-81e7-6e847556e07e" /> |
+| *Prototipo de la información detallada* | 
+<img width="824" height="874" alt="image" src="https://github.com/user-attachments/assets/1fd9d276-6598-4bae-941f-212c1db2c759" />
+<img width="836" height="344" alt="image" src="https://github.com/user-attachments/assets/0299a670-2931-4575-9666-79985db10b50" />
+
+ |
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
@@ -249,7 +272,9 @@ Este espacio contiene las Historias de Usuario (HU) del proyecto **EcoAventura**
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Métricas de plataforma               | Como administrador, quiero visualizar estadísticas sobre los sitios más visitados y comentarios. |
 | *Criterios de aceptación*          | - Panel con gráficos/estadísticas de visitas.<br>- Filtros por categoría y popularidad.<br>- Sección de comentarios recientes. |
-| *Prototipo de la información detallada* | <img width="1899" height="657" alt="Captura de pantalla 2026-02-25 113743" src="https://github.com/user-attachments/assets/1eca6eea-014f-4da5-abca-c6b08a369a92" /> |
+| *Prototipo de la información detallada* | 
+<img width="1436" height="376" alt="image" src="https://github.com/user-attachments/assets/6f953d06-98bf-4444-8a4c-7f0348c27189" />
+ |
 
 | Criterio      | Revisión                                                                                 |
 |---------------|------------------------------------------------------------------------------------------|
